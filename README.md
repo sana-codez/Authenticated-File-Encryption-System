@@ -70,7 +70,7 @@ The application includes a graphical user interface (GUI) that makes file encryp
 ### Step 1: Clone the repository
 
 ```bash
-git clone https://github.com/sana2006-dotcom/Authenticated-File-Encryption-System.git
+git clone https://github.com/sana-codez/Authenticated-File-Encryption-System.git
 ```
 
 ### Step 2: Navigate to the project directory
